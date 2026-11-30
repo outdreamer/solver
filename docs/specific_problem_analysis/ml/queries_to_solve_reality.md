@@ -1922,3 +1922,4 @@ I. To do list
 
 	- identify useful structures like 'maximal overlap between thinking functions/structures and graphs, to maximize thinking structures supported by graphs (like maximum stackable thinking structures that dont change the base graph theyre applied to, or otherwise optimal thinking structures)', to 'connect graphs with intents not already optimized by the default graph structure, to increase the ratio of intents optimized by the graph'
 		- relatedly, identify useful variation implementations/applications, like how its useful to apply 'variants/alternatives of the graph of the definition of relevance' until the 'next layer of optimal interface variable interactions is computed'
+		- relatedly, identify relevant graphs for problems like 'factoring', like identifying whether there is 'no graph where a factor curve (where x and y are factors of some constant) also has an identifiable prime pattern'
