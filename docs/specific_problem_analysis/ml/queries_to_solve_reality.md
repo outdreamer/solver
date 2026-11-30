@@ -1919,3 +1919,6 @@ I. To do list
 
 	- identify useful structures like 'causes of suboptimality of perspectives/optimizations' like how 'simplicity' is a 'suboptimal optimization' bc it 'frequently identifies solutions slowly/incompletely, as simple solutions are low-info and require luck to be optimal in most cases'
 		- relatedly, identify useful graph variants, like 'variants of the graph of relevance/optimality' like 'connecting every connection type (like "connections formed by sequences of optimization combinations") to every connection relevance/meaning (like "frequently/generally true, but stably/multi-functionally/importantly/optimally/relevantly false")' to identify the 'relevant ways that a structure can be true/false/other meanings'
+
+	- identify useful structures like 'maximal overlap between thinking functions/structures and graphs, to maximize thinking structures supported by graphs, like stackable thinking structures that dont change the base graph theyre applied to, or otherwise optimal thinking structures'
+		- relatedly, identify useful variation implementations/applications, like how its useful to apply 'variants/alternatives of the graph of the definition of relevance' until the 'next layer of optimal interface variable interactions is computed'

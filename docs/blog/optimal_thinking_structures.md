@@ -23,3 +23,5 @@ Related intents of thinking structures include:
 - identifying 'thinking structures that can identify/generate/optimize other thinking structures' and optimal graphs to 'apply thinking structures on', and optimal applications/intents to 'apply thinking structures for'
 - identifying 'differences between graphs/structures and intents/applications' that represent useful 'opportunities to generate thinking structures to connect these differences'
 - identifying 'thinking structures that can identify/generate/apply/change any relevant connection/sequence/pattern/structure'
+- identifying 'sequences/combinations/structures' of thinking structures that 'generate relevant connections/graphs/perspectives/structures'
+- identifying 'relevant' thinking structures like 'thinking structures that optimize the graph theyre applied to'
