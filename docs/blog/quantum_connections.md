@@ -14,6 +14,12 @@ It's useful to identify possible variables/functions/structures of quantum conne
 - stacking layered/embedded connections on a base connection
 - connection patterns like 'alternating/regular connections'
 - connection graphs ('creating quantum connections' is similar to 'creating a temporary/unstable network/graph', so 'graph intents/optimizations/structures' also apply, as 'connections' generate 'graphs')
+- 'default' quantum connections which are already connected
+- 'strong/stable' quantum connections with multiple connections
+- 'opposing variables' of quantum connections (like how 'solving for independence' can 'solve for dependence/connections')
+- info that is 'specifically trivial to connect' with quantum connections
+- quantum algorithm optimization structures, like how a graph of connections is more useful than one connection, so that if one connection is broken, the info can be stored on an adjacent connection in the graph rather than lost
+- structures which 'resist quantum connections' (like constant structures)
 
 
 ## Optimizations
