@@ -1,6 +1,6 @@
 # Graphs for Intents
 
-It's useful to identify specific graphs that are useful for intents.
+It's useful to identify specific graphs that are useful for intents, and the 'patterns of these graph/intent interactions'.
 
 
 ## Examples
