@@ -5,7 +5,7 @@ It's useful to identify variants of a 'learning' structure, like a graph impleme
 
 ## Examples
 
-The following are examples of 'learning' graphs:
+The following are examples of 'learning' structures/graphs:
 - a graph of 'different complexity/problem units', where the 'learning function' first 'generates these units', then 'identifies matching structures of the units' (where variants of the graph/function also 'generate/organize causal connections between these complexity units' or 'generate relevant variation of complexity units like "sequences/combinations/graphs of complexity units"')
 	- similarly, a graph of 'variables/concepts/definitions', where the 'learning function' identifies useful 'specifications (like problem interactions)' of the definitions, then applies those definitions as inputs to more complex connections/sequences/graphs
 - a graph of 'function interaction structures', where the 'learning function' optimizes these function interactions
