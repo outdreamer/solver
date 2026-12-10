@@ -49,6 +49,7 @@ Optimal singularities:
 
 - a relevant graph can be applied as a 'new thinking type' or a 'new variable prediction/connection/identification function' or a 'new language' or a 'new problem-solving structure' because each relevant graph 'connects variables in a new/otherwise relevant way', and a 'relevant graph of reality' can be used to 'identify/generate/solve/apply reality'
 - 'graphs of relevant graphs of reality' can be applied to create structures like a 'reality optimization super-highway' or a 'reality collision/conflict resolution machine' or a 'reality gun/battery/center of gravity', to enable functions like 'reality embeddings (embedding realities in other realities)' and 'reality conductions (applying realities to super-charge other realities)' or 'reality expansions (to enable interactions with other realities by increasing relevant variation in a reality)'
+- in different system states, like a 'state where there are "so many quantum connections trivially connecting maximally different points in the universe" that the type of time measured by "3d distance traveled" is obsolete', 'identifying graphs of states that optimize for useful intents, where different time types are enabled in different points in sequences of graphs of states', is a useful graph intent to solve, to maximize 'time in graphs'
 
 
 ## Reality intents
