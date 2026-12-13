@@ -73,6 +73,7 @@ To summarize, the killer points against evil are:
 8. an 'evil' perspective is never optimal ('minimizing work' is never the right priority to apply on its own)
 9. 'evil' applied to 'evil' is 'justice/optimality/goodness'
 10. 'evil' is simple/boring/predictable to every other brain, which is more relevant/realistic/complex by definition
-
+11. it's optimal to get rid of 'evil' rather than using it for any possible intent
+12. any other perspective can optimally/relevantly beat 'evil'
 
 Try to come up with a graph where these connections are obvious/trivial to identify/generate.
