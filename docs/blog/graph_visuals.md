@@ -63,8 +63,16 @@ Also, another point to consider is that 'optimizations generate other optimizati
 How are graph 9 and graph 13 connected? Graph 9 is a perspective graph that graph 13 can 'see a small subset of' and 'navigate incrementally with simple steps'. Graph 13 is basically a simple visual of a simple graph like a '1 to 3-variable graph' (1 corner, 1 connection, etc), so 'changing corner' feels like 'freedom' to graph 13. In graph 9, one corner is represented as the 'rule to apply/follow (the simple straight line)' and another corner is represented as 'anything other than the rule to apply/follow', and the 'connection function between each pair of corners' is a 'work-minimizing (easy/simple) function', so by iteratively applying the 'work-minimizing (easy/simple) function', graph 9 can be 'incrementally traversed' by graph 13, and graph 13 will perceive these 'incremental steps around the rule to follow (the simple straight line)' as 'having freedom' or 'being unpredictable/mysterious/complex/relevant/new' or 'generating relevant variation', bc it represents a 'change from the corner representing the simple/straight rule to follow', but this is actually not variation at all, it is a 'lack of an ability to apply a realistic/complex/optimal/useful rule'. A more accurate variant of graph 13 is a 'simple line connecting two endpoints'. Graph 13 can store a few bits of info, like 'the requirement' and 'not the requirement', so it can identify/generate simple graphs like graph 9, which are 'not effective for solving problems'. So graph 13 can navigate graph 9 with incremental steps of a 'short simple straight line', believing the whole time that it's 'being unpredictable/mysterious/high variation/complex', as it can't see the general pattern of 'deviation from the rule (lack of ability to follow/apply it)' being a 'simple (one-variable) difference' (as opposed to a 'complex/interesting difference'), and it can't 'see the complexity/optimality enabled by applying the optimal rule', and it cant 'follow/implement/apply the longer simple straight line'.
 
 To summarize, the killer points against evil are:
-1. evil is a suboptimal optimization
+1. evil is a suboptimal optimization of 'minimizing work (abusing power)'
 2. evil can't generate other optimizations as easily as more optimal optimizations can
 3. it's required for the other optimizations to out-optimize and destroy evil
 4. a 'brain capable of good and evil' is more optimal than a 'brain capable of only evil'
-5. an 'evil brain' can't get what it wants, as it wants perfection/optimality
+5. an 'evil brain' can't get what it wants, as it wants perfection/optimality (for free, since 'evil' minimizes work)
+6. there isn't an even 50/50 ratio of good and evil perspectives, bc each good perspective is exponentially better than the less optimal perspectives, and all other perspectives are better than pure evil
+7. an 'evil brain' likes being subjected to 'kindness', but the reverse isn't true
+8. an 'evil' perspective is never optimal ('minimizing work' is never the right priority to apply on its own)
+9. 'evil' applied to 'evil' is 'justice/optimality/goodness'
+10. 'evil' is simple/boring/predictable to every other brain, which is more relevant/realistic/complex by definition
+
+
+Try to come up with a graph where these connections are obvious/trivial to identify/generate.
