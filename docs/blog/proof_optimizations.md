@@ -11,6 +11,9 @@ Examples of proof-optimizing queries include:
 - identify graphs that identify/generate 'similarities across proofs' like 'patterns in proof structures' such as 'similar structures of queries across graphs'
 - identify graphs that trivialize/optimize other proofs
 - identify 'similarities in relevance/meaning' that 'trivialize/optimize proofs'
+- identify a graph that enables 'any query to eventually prove this variable set connection structure'
+- identify 'query/optimization patterns of proof graphs'
+- identify optimizations/maximums of 'proof interactivity/optimality'
 
 
 ## Related Intents
