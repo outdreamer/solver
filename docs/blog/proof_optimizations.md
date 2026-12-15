@@ -1,0 +1,20 @@
+# Proof Optimizations
+
+It's useful to identify queries to optimize proofs.
+
+
+## Examples
+
+Examples of proof-optimizing queries include:
+- identify a 'more unitary/trivial/linear/optimal sequence' from the 'same/similar start/end points as this proof'
+- identify concepts that can reduce iterations in this proof
+- identify graphs that identify/generate 'similarities across proofs' like 'patterns in proof structures' such as 'similar structures of queries across graphs'
+- identify graphs that trivialize/optimize other proofs
+- identify 'similarities in relevance/meaning' that 'trivialize/optimize proofs'
+
+
+## Related Intents
+
+Related intents of 'optimizing proofs' include:
+- identifying 'patterns in proofs' (like 'having common components, like truth input components, like stability/frequency')
+- identifying 'patterns in unsolved problems or unprovable structures' (like 'involving similarly random processes') to identify 'concepts to connect' like 'complexity/randomness/uncertainty'
