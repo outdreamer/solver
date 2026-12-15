@@ -16,6 +16,9 @@ Examples of proof-optimizing queries include:
 - identify optimizations/maximums of 'proof interactivity/optimality'
 - identify 'maximal equivalent relevance sequences' ('sequences that have the same relevance across every point/subset of the sequence')
 - identify the 'limit of relevance of a proof to general problem-solving intents' like 'maintaining a high ratio of solution/problem variation'
+- identify 'alternate/optimal info' that can 'generate the same proof'
+- identify 'alternate proofs' of the general/relevant/optimal variant of the proof ('prove it generally/absolutely/relevantly')
+- identify 'relevant proofs of a proof' like 'proving that not only is something true but it could never not be true (absolutely true)'
 
 
 ## Related Intents
