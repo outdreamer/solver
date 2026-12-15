@@ -19,6 +19,8 @@ Examples of proof-optimizing queries include:
 - identify 'alternate/optimal info' that can 'generate the same proof'
 - identify 'alternate proofs' of the general/relevant/optimal variant of the proof ('prove it generally/absolutely/relevantly')
 - identify 'relevant proofs of a proof' like 'proving that not only is something true but it could never not be true (absolutely true)'
+- identify 'more optimal alternative connections to prove than the proved connection' and 'optimal connections that can be proved now that this connection is proved'
+- identify connections/similarities like 'generalizations' that standardize/connect proofs
 
 
 ## Related Intents
