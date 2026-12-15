@@ -14,6 +14,7 @@ Examples of proof-optimizing queries include:
 - identify a graph that enables 'any query to eventually prove this variable set connection structure'
 - identify 'query/optimization patterns of proof graphs'
 - identify optimizations/maximums of 'proof interactivity/optimality'
+- identify 'maximal equivalent relevance sequences' ('sequences that have the same relevance across every point/subset of the sequence')
 
 
 ## Related Intents
