@@ -67,13 +67,15 @@ To summarize, the killer points against evil are:
 2. evil can't generate other optimizations as easily as more optimal optimizations can
 3. it's required for the other optimizations to out-optimize and destroy evil
 4. a 'brain capable of good and evil' is more optimal than a 'brain capable of only evil'
-5. an 'evil brain' can't get what it wants, as it wants perfection/optimality (for free, since 'evil' minimizes work)
-6. there isn't an even 50/50 ratio of good and evil perspectives, bc each good perspective is exponentially better than the less optimal perspectives, and all other perspectives are better than pure evil
-7. an 'evil brain' likes being subjected to 'kindness', but the reverse isn't true
-8. an 'evil' perspective is never optimal ('minimizing work' is never the right priority to apply on its own)
-9. 'evil' applied to 'evil' is 'justice/optimality/goodness'
-10. 'evil' is simple/boring/predictable to every other brain, which is more relevant/realistic/complex by definition
-11. it's optimal to get rid of 'evil' rather than using it for any possible intent
+5. an 'evil brain' can't get what it wants, as it wants perfection/optimality (for free, since 'evil' tries to 'minimize work', and by trying to 'minimize work', it 'creates work for itself' like 'avoiding justice/truth/evaluation/identification')
+6. there isn't an 'even 50/50 ratio' of good and evil perspectives, bc each good perspective is exponentially better than the less optimal perspectives, and all other perspectives are better than pure evil
+7. 'evil' likes 'being subjected to kindness (getting something for free)', but the reverse isn't true (good doesnt like 'being subjected to evil'), and 'evil kills evil' but the opposite isnt true ('good doesnt kill good', and also 'good kills evil', which means 'both groups kill evil' but 'only one group kills good')
+8. an 'evil' perspective is never optimal ('minimizing work' is never the right priority to apply on its own, it always requires other perspectives to survive)
+9. 'evil (cruelty)' applied to 'evil' is 'justice/optimality/goodness'
+10. 'evil' is simple/boring/predictable to every other brain (every other brain being more relevant/realistic/complex by definition)
+11. it's optimal to get rid of 'evil', rather than 'keeping it alive or using it for any possible intent'
 12. any other perspective can optimally/relevantly beat 'evil'
+13. a 'good' structure (like an 'optimal invention'), when 'used by evil', 'becomes evil by association', but doesnt 'serve/enable/empower evil', since evil 'wants power but cant get perfect power' ('every evil person wants total control, which is logically inconsistent')
+14. an 'infinite number of evil structures' cant win against or equal 'even one good/optimal structure', since evil is 'against evolution/optimality' and 'optimality always wins'
 
 Try to come up with a graph where these connections are obvious/trivial to identify/generate.

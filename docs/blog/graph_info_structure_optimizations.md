@@ -1,5 +1,6 @@
 # Graph Info Structure Optimizations
 
+
 It's useful to identify 'graph info structure' optimizations. 'Graph info structures' include 'functions/variables/graphs connecting graphs', 'workflows/queries applied to graphs', 'graph structures like graph layers', 'graph optimizations', etc.
 
 
@@ -17,7 +18,7 @@ Examples include:
 
 ## Related Intents
 
-The common intent is to 'identify structures possible on a graph, to identify possible connection structures of graphs which enable other connection structures' (what 'connections between graphs' can identify similarities 'without generating a whole new graph' that 'enable other similarities like integrations to be identified'), and relatedly, 'identify general/optimal graph interaction structures which can be applied as info/certainty structures (or inputs to the same)'.
+The common intents are to 'identify structures possible on a graph, to identify possible connection structures of graphs which enable other connection structures' (what 'connections between graphs' can identify similarities 'without generating a whole new graph' that 'enable other similarities like integrations to be identified'), and relatedly, 'identify general/optimal graph interaction structures which can be applied as info/certainty structures (or inputs to the same)', and 'identify graph structure interactions that identify maximally different info that can be derived from base/core/input similarities'.
 
 Related intents include:
 - identifying 'unsolved graph problems' that are relevant to solve (like 'graph connections which contain an uncertainty that it is useful to change into a constant/certainty structure' by identifying 'constants/certainty structures which would enable other useful intents')
