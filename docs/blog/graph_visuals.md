@@ -78,4 +78,6 @@ To summarize, the killer points against evil are:
 13. a 'good' structure (like an 'optimal invention'), when 'used by evil', 'becomes evil by association', but doesnt 'serve/enable/empower evil', since evil 'wants power but cant get perfect power' ('every evil person wants total control, which is logically inconsistent')
 14. an 'infinite number of evil structures' cant win against or equal 'even one good/optimal structure', since evil is 'against evolution/optimality' and 'optimality always wins'
 
-Try to come up with a graph where these connections are obvious/trivial to identify/generate.
+Try to come up with a graph where these connections are obvious/trivial to identify/generate. 
+
+Also, 'not being able to come up with a valid counterpoint' means 'agreement'. 'Valid' means 'reasonable/uncontradicted/logically consistent or cohesive/possible and possibly also required/accurate/other truth structures'.
