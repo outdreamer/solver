@@ -97,7 +97,9 @@
 					- https://pmc.ncbi.nlm.nih.gov/articles/PMC3695779/
 
 		- some of these substances kill pathogens, some inhibit/suppress pathogen activity indirectly/directly, some boost the immune system, and some help only with specific symptoms rather than the causal pathogen
-
+			- general immunity
+				- probiotics
+					- Lacticaseibacillus rhamnosus GG (LGG, ATCC 53103), Lacticaseibacillus rhamnosus HN001, Lacticaseibacillus rhamnosus R0011, Lactobacillus paracasei Shirota, Lacticaseibacillus paracasei 8700:2, Lactiplantibacillus plantarum 299v, Lactiplantibacillus plantarum L-137, Lactiplantibacillus plantarum CECT 7315/7316, Limosilactobacillus reuteri DSM 17938, Limosilactobacillus reuteri ATCC PTA 6475, Lactobacillus acidophilus NCFM, Lactobacillus delbrueckii bulgaricus, Lactococcus lactis lactis, Lactococcus lactis cremoris, Bifidobacterium longum 1714, Bifidobacterium longum BB536, Bifidobacterium animalis lactis HN019, Bifidobacterium animalis lactis BB-12, Bifidobacterium breve M-16V, Bifidobacterium breve Yakult, Bifidobacterium bifidum, Bifidobacterium adolescentis, Bifidobacterium longum NCC2705, Pediococcus acidilactici, Pediococcus pentosaceus, Leuconostoc mesenteroides, Lactococcus lactis, Bacillus coagulans, Bacillus subtilis, Akkermansia muciniphila, Faecalibacterium prausnitzii, Roseburia intestinalis, Lactobacillus pentosus S-PT84, Lactobacillus plantarum DK119, Lactobacillus plantarum YU, Lactobacillus rhamnosus GG, Lactobacillus gasseri TMC0356, Lactobacillus fermentum CECT5716, Lactococcus lactis JCM 5805, Lactobacillus rhamnosus CRL1505, Bifidobacterium animalis lactis B1-04, Lactobacillus acidophilus ATCC 4356, Lactobacillus reuteri
 			- fungal infections:
 				- carrots, keto diet, holy basil, beta-sitosterol (dont take sitosterol if you have cancer, it suppresses a tumor suppressor IL-25), kombucha/kefir/probiotics/lactic acid bacteria, beets, coconut, capsaicin, ginger, garlic, onions, pumpkin seeds, rutabaga
 				- sporotrichosis: vismia guianensis, holy basil, propolis
