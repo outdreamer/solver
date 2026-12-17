@@ -114,6 +114,7 @@ Pathogen/immunity variables:
 - general variables
 - immune state type (like 'th1/th2') and immune activation patterns (like 'immune state type alternation patterns during circadian cycles')
 - ratios of 'opposing cell types'
+- antimicrobial peptides
 - 'stacks of errors creating ambiguities that hide structures from the immune system' and 'remaining differences not hidden behind ambiguities' and 'triggers of differences to expose hidden structures'
 
 Autoimmunity variables:
@@ -124,3 +125,5 @@ Autoimmunity variables:
 - identifying 'useful immune state changes' and 'combinations of solutions creating useful immune state changes'
 
 Solving general problems like 'identifying/clearing damaged cells' or 'increasing cell turnover' or 'solving for which bacteria to use to change immune states in an optimal direction' solves problems in 'multiple problem states'.
+
+A high ratio of problems like '70% of bio system problems' can be solved/reduced/prevented by 'consuming kefir/algae/probiotics, exercising, avoiding pollution, fixing vitamin deficiencies, optimizing sleep/sun exposure, using cancer cell-killing substances like ashwagandha/modified citrus pectin, occasionally fasting like once a month, intermittent fasting, and eating a low-carb, anti-inflammatory diet including foods like oatmeal' - the remaining problems to solve are the above referenced 'general problems' like 'exposing hidden pathogens' and 'removing damaged cells' and 'correcting the microbiome with specific bacteria/algae to optimize immune states' which will solve the 'remaining 20 - 30% of problems', after which rare problems like 'rare genetic disorders' represent a remaining '1% of unsolved problems' which can likely be solved soon with 'specified CRISPR solutions'.
