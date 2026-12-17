@@ -141,3 +141,4 @@ Required alternate remaining specific intents to solve, for solving the general 
 - identify untested solution structures (like 'untested bacteria/radiation' or 'untested bacteria/radiation combinations/ratios')
 - identifying the 'most important cells to remove, in what priority/sequence/combination/network/structure' (like 'removing the most replicable or damaged cells first')
 - identifying optimizations useful for 'clearing damaged cells, once identified/exposed to the immune system'
+- identifying problem spaces with 'low info ratios' to identify 'remaining info relevant to the problem', so that existing solutions like 'identifying specific causal sequences' can be applied to the 'higher info problem space', once info is identified (identifying problems where 'specific available info is relatively low compared to more well-defined high info problem types', like where 'differentiating surface proteins havent been identified yet')
