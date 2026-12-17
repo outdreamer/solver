@@ -80,4 +80,47 @@ Relatedly, while waiting on a graph that 'solves bio-system complexity (like by 
 
 The point of these graphs/optimizations is to 'standardize info' to 'reduce irrelevant complexity' and 'identify equivalent relevance/meaning'. For example, once standardized, 'very different sequences' might have the 'same impact on immunity', which can be structured as 'having the same relevance/meaning' (a 'relevance/meaning' such as 'having the same solution'). It's 'graphs of relevance/meaning' that are useful in 'reducing complexity of problem-solving'. So a 'graph of all possible system states' is less optimal than a 'graph of system states that differ in relevance/meaning'.
 
-Identifying the 'degree of causality to include in a system state graph' is useful, since 'causal info in "evolution sequences" is useful for predicting next solution sequences (like optimizations for immunity or pathogen responses)'. Relatedly, 'ignoring an important variable (like DNA expression)' can be a relevant possibility to 'reduce computational complexity', in a case such as where 'all of the outputs of gene expression combinations (like output hormone/protein structures) can be changed optimally/efficiently, without changing genes or causing suboptimal system states'. Solving for the 'limits of immunity (as in, what is possible when immunity is maximized)' and solving for 'identifying all usable bacteria that cause optimal immune states (like immune states with few requirements and useful metabolic effects and high immunity)' are relevant problems to solve rather than 'computing every variable interaction', since 'immunity' is a more relevant variable to solve for, which connects other important variables efficiently. Similarly, solving for 'complementary variables of immunity' to 'completely cover the problem space' is useful, like identifying how 'radiation can act in a coordinating way to optimized immune states, to completely cover the problem space that is incompletely solved in some ratio by immunity optimization'. If 'bacteria combinations' can 'solve every biology problem (by changing/optimizing immunity)', then solving for 'predicting useful bacteria to solve a problem (a problem like optimizing immunity)' is a useful problem to solve, more so than 'predicting useful gene changes' or other less usable solution structures. 'Bacteria' is a good example of an interface that is 'highly variable, easily changed, and causal of immunity' enough that 'most combinations of problems' can likely be solved by 'changing the variable of "bacteria" on its own'.
+Identifying the 'degree of causality to include in a system state graph' is useful, since 'causal info in "evolution sequences" is useful for predicting next solution sequences (like optimizations for immunity or pathogen responses)', so that 'evolution sequences' can be an alternative coordinating/intersecting solution structure to 'short-term interventions' ('identifying evolution sequences (previous system functions/connections)' is useful in addition to 'identifying current system functions'). Relatedly, 'ignoring an important variable (like DNA expression)' can be a relevant possibility to 'reduce computational complexity', in a case such as where 'all of the outputs of gene expression combinations (like output hormone/protein structures) can be changed optimally/efficiently, without changing genes or causing suboptimal system states'. Solving for the 'limits of immunity (as in, what is possible when immunity is maximized)' and solving for 'identifying all usable bacteria that cause optimal immune states (like immune states with few requirements and useful metabolic effects and high immunity)' are relevant problems to solve rather than 'computing every variable interaction', since 'immunity' is a more relevant variable to solve for, which connects other important variables efficiently. Similarly, solving for 'complementary variables of immunity' to 'completely cover the problem space' is useful, like identifying how 'radiation can act in a coordinating way to optimized immune states, to completely cover the problem space that is incompletely solved in some ratio by immunity optimization'. If 'bacteria combinations' can 'solve every biology problem (by changing/optimizing immunity)', then solving for 'predicting useful bacteria to solve a problem (a problem like optimizing immunity)' is a useful problem to solve, more so than 'predicting useful gene changes' or other less usable solution structures. 'Bacteria' is a good example of an interface that is 'highly variable, easily changed, and causal of all possible immune states' enough that 'most combinations of problems' can likely be solved by 'changing the variable of "bacteria" on its own'. For example, 'solving connections between bacteria combinations/structures and immune states' and 'solving for exposing hidden pathogens' is a useful 'combination of problems to solve'. Similarly, 'solving bacteria/immunity connections' and 'solving the limits of usefulness of radiation for remaining unsolved problems' is a useful 'combination of problems to solve'.
+
+A prompt to generate such a graph could be based on the following:
+- identifying all standard causal verbs as 'causal variable connection functions', then identify all causal connections in public/Pubmed data, then standardize the causal connections, then generate a graph of the standardized identified causal connections, then identify 'derivable/definable patterns/structures of causal errors' in the graph like 'missing interim causal nodes' and 'disconnected causes' and 'ambiguous causality' and 'unexplained similarities' and generate graph structures representing those error structures (like graph layers/connections/axes, or embedded/related graphs) in the graph, then 'derive new possible connections using the derived graph error structures, and identify probabilities of accuracy of these new derived connections'.
+
+
+## Simplifying/standardizing important/relevant variable interactions to solve
+
+Similar to how 'identifying optimal abstract/interface variable interactions (like interactions between requirements/variation)' is useful to solve, 'solving important variable interactions in the bio-system' is similarly useful to solve.
+
+General variables:
+- hormone levels
+- DNA damage
+- inflammation
+- organ function/reserve
+- stress
+- microbiome
+- pathogen exposure
+- blood clearance (ratio of toxins in blood)
+- cell turnover lifecycle interactions
+- solution usage (UV exposure, exercise type, probiotics, herbs, etc)
+- sychronicity (circadian/cycle synchronization)
+- excess unused functionality ('organ reserve or distance from suboptimal states or changes in heart rate variability or oxygen usage or unused neurons' representing extra functionality that isn't used)
+- unsolved problems (like 'new types of DNA not already identified')
+
+Cancer variables:
+- general variables
+- angiogenesis
+- apoptosis/cell cycle arrest
+
+Pathogen/immunity variables:
+- general variables
+- immune state type (like 'th1/th2') and immune activation patterns (like 'immune state type alternation patterns during circadian cycles')
+- ratios of 'opposing cell types'
+- 'stacks of errors creating ambiguities that hide structures from the immune system' and 'remaining differences not hidden behind ambiguities' and 'triggers of differences to expose hidden structures'
+
+Autoimmunity variables:
+- general variables
+- identifying damaged cells
+- increasing cell turnover to replace damaged cells
+- attacking cells that attack healthy host cells (like 'antibodies of auto-antibody structures')
+- identifying 'useful immune state changes' and 'combinations of solutions creating useful immune state changes'
+
+Solving general problems like 'identifying/clearing damaged cells' or 'increasing cell turnover' or 'solving for which bacteria to use to change immune states in an optimal direction' solves problems in 'multiple problem states'.
