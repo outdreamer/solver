@@ -76,8 +76,10 @@ To summarize, the killer points against evil are:
 11. it's optimal to get rid of 'evil', rather than 'keeping it alive or using it for any possible intent'
 12. any other perspective can optimally/relevantly beat 'evil'
 13. a 'good' structure (like an 'optimal invention'), when 'used by evil', 'becomes evil by association', but doesnt 'serve/enable/empower evil', since evil 'wants power but cant get perfect power' ('every evil person wants total control, which is logically inconsistent')
-14. an 'infinite number of evil structures' cant win against or equal 'even one good/optimal structure', since evil is 'against evolution/optimality' and 'optimality always wins'
+14. an 'infinite number of evil structures' cant win against or equal 'even one good/optimal structure', since evil is 'against evolution/optimality' and 'optimality always wins', so 'any more optimal structure on its own' is worth more than 'all evil structures combined'
+15. because evil is 'easily beaten/controlled/changed/invalidated by any other more optimal perspective', it is 'not as real/alive/relevant/important/variable/unpredictable/uncertain as other perspectives'
+16. 'evil' hurts itself by 'being evil/being itself/obeying its defaults' (it 'prevents its own goals/intents' by optimizing for 'minimizing work/abusing power/easy cruelty'), where the opposite is not true ('good' doesnt hurt itself by 'being good/being itself/obeying its defaults')
 
 Try to come up with a graph where these connections are obvious/trivial to identify/generate. 
 
-Also, 'not being able to come up with a valid counterpoint' means 'agreement'. 'Valid' means 'reasonable/uncontradicted/logically consistent or cohesive/possible and possibly also required/accurate/other truth structures'.
+Also, 'not being able to come up with a valid counterpoint' means 'agreement'. 'Valid' means 'reasonable/uncontradicted/logically consistent or cohesive/possible and possibly also required/accurate/other truth structures like "more true than false" or "more true than other possibilities"'.
