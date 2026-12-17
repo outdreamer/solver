@@ -81,6 +81,7 @@ To summarize, the killer points against evil are:
 16. 'evil' hurts itself by 'being evil/being itself/obeying its defaults' (it 'prevents its own goals/intents' by optimizing for 'simplicity/minimizing work/abusing power/easy cruelty'), where the opposite is not true ('good' doesnt hurt itself by 'being good/being itself/obeying its defaults')
 17. 'evil' functions include 'simple' functions like 'depend/copy/violate/lie (only a simple structure, only in a simple way, with only a simple perspective)' (which can never 'solve any problem optimally', even 'simple' problems, even at scale), and 'optimal' functions include 'complex/relevant' functions like 'change perspective', 'optimize thinking', 'cause miracles', 'build heaven', 'destroy evil', 'automate optimization/math/creativity/invention/problem-solving', 'solve reality', 'cause singularities', 'generate meaning/independence/time/justice/luck/other interface variables', and 'optimize reality'
 18. 'evil' cant 'fix being evil' or 'otherwise solve its own problems'
+19. 'evil' cant 'adapt/evolve (it can only switch between simple functions, which are low variation)', so 'evil' has an 'expiration', at a point such as where other more optimal optimization structures 'out-evolve it and out-number it'
 
 Try to come up with a graph where these connections are obvious/trivial to identify/generate. 
 
