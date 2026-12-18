@@ -152,4 +152,4 @@ Future optimized 'bio-system states' to 'filter intents, by which future states 
 - a state where genes naturally generate all essential substances not already generated
 - a state where cell damage is not possible, or where cell damage is irrelevant bc cell turnover is optimized
 - a state where evolution is extremely efficient and intra-generational
-- a state where more variables are trivially connected, so that any variable can trivially change/control the other variables
+- a state where more variables are trivially connected, so that any variable can trivially change/control the other variables (like by 'increasing cell communication' or 'adding multi-directionality to connections')
