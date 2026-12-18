@@ -142,3 +142,14 @@ Required alternate remaining specific intents to solve, for solving the general 
 - identifying the 'most important cells to remove, in what priority/sequence/combination/network/structure' (like 'removing the most replicable or damaged cells first')
 - identifying optimizations useful for 'clearing damaged cells, once identified/exposed to the immune system'
 - identifying problem spaces with 'low info ratios' to identify 'remaining info relevant to the problem', so that existing solutions like 'identifying specific causal sequences' can be applied to the 'higher info problem space', once info is identified (identifying problems where 'specific available info is relatively low compared to more well-defined high info problem types', like where 'differentiating surface proteins havent been identified yet')
+
+
+## Future optimized system states
+
+Future optimized 'bio-system states' to 'filter intents, by which future states are enabled by current/planned intents' include:
+- a state where immunity prevents all unrecognized cells from being interactive
+- a state where only one use of one medicine is required (like a DNA treatment that creates permanent protein factories of all relevant proteins)
+- a state where genes naturally generate all essential substances not already generated
+- a state where cell damage is not possible, or where cell damage is irrelevant bc cell turnover is optimized
+- a state where evolution is extremely efficient and intra-generational
+- a state where more variables are trivially connected, so that any variable can trivially change/control the other variables

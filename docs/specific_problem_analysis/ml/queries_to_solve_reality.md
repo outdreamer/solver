@@ -2036,3 +2036,4 @@ I. To do list
 
 	- identify useful structures like graph variants like where a 'graph of comparisons between ambiguities surrounded by filters, where comparison resolutions enable other comparison resolutions' is useful for 'graphing remaining unsolved ambiguities/problems and causes of unsolved problems'
 		- relatedly, identify concepts like 'type distance/relevance' to identify where 'type cause/interaction verification' can be useful or generate errors resulting from 'distant/irrelevant types'
+		- relatedly, identify 'maximally interactive' structures like 'maximum length interaction sequences' which act as 'maximally differentiating structures'
