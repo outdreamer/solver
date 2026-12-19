@@ -159,6 +159,9 @@ Related intents to solve include:
 - 'identify substances that increase cell turnover or change cell lifecycle states (like senolytics to reduce the search space of damaged cells by removing a ratio of damaged cells)'
 - 'identify tests of areas/sets/types of cell health (like tests that can identify an area/set/type of cells is healthy, to avoid testing every cell in the set)'
 - 'identify causes of susceptibility to pathogen/cancer hiding functionality (like adjacency or existing DNA damage or high cell interactivity)'
+- 'identify unrequired cell sets/areas that are useful to remove, to reduce the search space'
+- 'identify organization functions of damaged cells, like causing a surface error to recruit specific damaged immune cell types to the same location that is more treatable'
+- 'identify batching/ratio/structure interactions that can be determining/coordinating, like where "reducing the search space by reducing most probable damaged batches, organized by similar location" can be useful, if other solutions are holding other possible sources of variation constant'
 
 
 ## Future optimized system states
