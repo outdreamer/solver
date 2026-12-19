@@ -162,6 +162,10 @@ Related intents to solve include:
 - 'identify unrequired cell sets/areas that are useful to remove, to reduce the search space'
 - 'identify organization functions of damaged cells, like causing a surface error to recruit specific damaged immune cell types to the same location that is more treatable'
 - 'identify batching/ratio/structure interactions that can be determining/coordinating, like where "reducing the search space by reducing most probable damaged batches, organized by similar location" can be useful, if other solutions are holding other possible sources of variation constant'
+- 'identify/generate cell structures/decoys to identify source cells hiding pathogens/cancer that destroy the source cell once it activates by trying to damage the decoy cell'
+- 'identify error structures like "uncertainties/impossibilities" like where there is "no existing specific structure that can bind to a pathogenic structure", which identifies "additional differentiation/specificity" as a solution structure'
+- 'identify causes of permanent inactivity of pathogens and specific structures to cause those causes'
+- 'identify useful 'adjacent DNA states' that can optimize for metrics like "cancer/pathogen inactivity"' which are useful targets for an 'engineered DNA-changing pathogen'
 
 
 ## Future optimized system states
