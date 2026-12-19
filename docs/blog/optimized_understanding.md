@@ -24,3 +24,4 @@ Other relevant graphs include:
 Examples of understanding-related intents include:
 - identifying 'optimal/specific optimization metrics (and optimal structures/combinations of these metrics)' of understanding
 - identifying 'useful applications of understanding, to apply as secondary optimization metrics'
+- identifying useful 'definitions/interactions/optimizations of understanding units/structures' (like 'understanding that enables other understanding' or 'understanding that completes/optimizes a graph of other understanding structures')
