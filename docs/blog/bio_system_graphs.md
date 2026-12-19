@@ -143,6 +143,23 @@ Required alternate remaining specific intents to solve, for solving the general 
 - identifying optimizations useful for 'clearing damaged cells, once identified/exposed to the immune system'
 - identifying problem spaces with 'low info ratios' to identify 'remaining info relevant to the problem', so that existing solutions like 'identifying specific causal sequences' can be applied to the 'higher info problem space', once info is identified (identifying problems where 'specific available info is relatively low compared to more well-defined high info problem types', like where 'differentiating surface proteins havent been identified yet')
 
+Related intents to solve include:
+- 'identify functions to add DNA damage that will reveal other DNA damage of damaged cells where pathogens/cancer mutations are hiding'
+- 'identify tests of unique identifiers of DNA damage'
+- 'standardize/similarize healthy cells, with health tests, health requirements to recruit/organize healthy cells, and health identifiers'
+- 'remove inputs to hiding functions (like immune signals)'
+- 'solve related intents (like solving drug resistance, by removing resistance components/types iteratively or limiting variation potential using distributed requirements)'
+- 'identify tests of DNA damage that induce useful DNA damage (that destroys only cells that are already damaged)'
+- 'identify immune/system states that are useful for revealing hidden pathogens (like how acidity promotes infection/cancer)'
+- 'identify coordinating covering solution structures (like how UV light can be used to activate immune functions externally, which can be used in coordination with internal functions to complete coverage)'
+- 'identify requirements of hidden pathogen functionality that would activate/reveal functionality'
+- 'identify/remove requirements of cells that hide pathogens/cancer (as in, can they perform other functions less, or do they require more resources, or are they less active)'
+- 'identify DNA changes in pathogens that can cause other DNA changes that deactivate pathogens (like more competitive, less harmful variants of pathogens)'
+- 'identify substances which can remove related/enabling damaged cells (like how cancer cells can hide pathogens, so modified citrus pectin can reduce this cell type which can hide pathogens)'
+- 'identify substances that increase cell turnover or change cell lifecycle states (like senolytics to reduce the search space of damaged cells by removing a ratio of damaged cells)'
+- 'identify tests of areas/sets/types of cell health (like tests that can identify an area/set/type of cells is healthy, to avoid testing every cell in the set)'
+- 'identify causes of susceptibility to pathogen/cancer hiding functionality (like adjacency or existing DNA damage or high cell interactivity)'
+
 
 ## Future optimized system states
 
