@@ -2,6 +2,7 @@
 		
 		- general solution structure
 			- a general solution structure to aim for would be a graph that trivially identifies optimal supplements for each condition (like identifying 'astragalus for heart inflammation' or 'algae for immunity' or 'oatmeal for cancer' or 'ginger for inflammation'), which likely include variables like 'interactive/surface structures' and 'ratios of combinations of components of each supplement'
+			- generally 'optimizing immunity' can take the form of 'consuming kefir/algae/probiotics, exercising, avoiding pollution, fixing vitamin deficiencies, optimizing sleep/sun exposure, using cancer cell-killing substances like ashwagandha/modified citrus pectin, occasionally fasting like once a month, intermittent fasting, and eating a low-carb, anti-inflammatory diet including foods like oatmeal'
 
 		- cancer
 			
