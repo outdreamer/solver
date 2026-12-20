@@ -178,6 +178,7 @@ Related intents to solve include:
 - 'identify similarity of requirements/functions' like how a 'required immune state change' may not match (as in 'be similar to') any 'existing function combinations' so 'variation is required in that position'
 - 'identify high relevance variables to change and causes of useful changes' like how 'changing immune memory to include specific cell surface proteins' is useful
 - 'identify "suboptimal/compounding errors" like where "requirements for removing damaged cells are themselves damaged" and identify "reductions of compounding errors (like isolations of compounding error causes)"'
+- 'identify "info gaps and other errors" that prevent generating a "graph of relevance in the bio-system", relevance structures like "equivalent alternate solutions", "position of required specificity/variation/optimization", "common preventable problem causes", "opposing/solution variables of problem types like irreversibilities/impossibilities", "suboptimal causality/interface variables", "important variable combination/structure interactions", "relevant cell type ratios", and other relevance structures'
 
 
 ## Future optimized system states
