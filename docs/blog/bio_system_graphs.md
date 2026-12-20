@@ -179,6 +179,7 @@ Related intents to solve include:
 - 'identify high relevance variables to change and causes of useful changes' like how 'changing immune memory to include specific cell surface proteins' is useful
 - 'identify "suboptimal/compounding errors" like where "requirements for removing damaged cells are themselves damaged" and identify "reductions of compounding errors (like isolations of compounding error causes)"'
 - 'identify "info gaps and other errors" that prevent generating a "graph of relevance in the bio-system", relevance structures like "equivalent alternate solutions", "position of required specificity/variation/optimization", "common preventable problem causes", "opposing/solution variables of problem types like irreversibilities/impossibilities", "suboptimal causality/interface variables", "important variable combination/structure interactions", "relevant cell type ratios", and other relevance structures'
+- 'identify a data set of relevant bio-system variable interactions (like "cell type ratios", "opposing immune effects interacting with optimal immune balance states", or "problem/solution ratios/structures/combinations") referenced in scientific research studies and generate useful variants of graphs connecting these variable interactions (like causal/similarity/optimization organization graphs)'
 
 
 ## Future optimized system states
