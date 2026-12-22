@@ -20,6 +20,8 @@ For example, the following combinations of graph structure types can be useful:
 - applying a 'graph with regular meaning interface connections' with another graph like a 'problem/solution connection graph' so that 'meaning is regularly integrated' such as how a regular 'problem/solution layer sequence' can mean 'matched/opposing problems/solutions'
 - applying a graph of 'iterations of interface structures' can be integrated with a graph of 'similar meanings of interface structures (as overlapping iterations)'
 
+From the other direction, it's possible to identify 'useful graph relevance' (like how 'unique connections can identify requirements') and identify 'graph integrations/combinations/optimizations that can generate filters/specifications that can generate unique connections'. At that point, once 'core levels of interface analysis' are identified (like mapping 'uniqueness' to 'requirements'), 'scaled relevance' can be identified (like 'identifying the relevance of uniqueness of priority connections').
+
 
 ## Related intents
 
