@@ -85,6 +85,12 @@ Identifying the 'degree of causality to include in a system state graph' is usef
 A prompt to generate such a graph could be based on the following:
 - identifying all standard causal verbs as 'causal variable connection functions', then identify all causal connections in public/Pubmed data, then standardize the causal connections, then generate a graph of the standardized identified causal connections, then identify 'derivable/definable patterns/structures of causal errors' in the graph like 'missing interim causal nodes' and 'disconnected causes' and 'ambiguous causality' and 'unexplained similarities' and generate graph structures representing those error structures (like graph layers/connections/axes, or embedded/related graphs) in the graph, then 'derive new possible connections using the derived graph error structures, and identify probabilities of accuracy of these new derived connections'.
 
+Other useful prompts can include examples like:
+- identify a graph of available data sets that makes problem structures like 'unrequired variation' and 'common causes across problem types' trivial to identify, either as 'simple/input structures' like 'nodes' or as 'output/emergent graph structures' like 'graph cluster layer axes' or 'opposing structures like problems/solutions'
+- identify a relevant/optimal combination of data sets to graph, which make it possible to identify 'differences from problem structures'
+- identify a combination of data sets to graph, which can create the most complete causal graph of the bio-system
+- identify relevance structures of the bio-system like 'important variable interactions with general problem types' and data sets which contain these relevant structures and their relevant/optimal interactions, and graph an optimized graph connecting these relevant structures causally or by similarity like similar importance or opposition (positioning opposing problems/solutions adjacently)
+
 
 ## Simplifying/standardizing important/relevant variable interactions to solve
 
@@ -180,7 +186,7 @@ Related intents to solve include:
 - 'identify "suboptimal/compounding errors" like where "requirements for removing damaged cells are themselves damaged" and identify "reductions of compounding errors (like isolations of compounding error causes)"'
 - 'identify "info gaps and other errors" that prevent generating a "graph of relevance in the bio-system", relevance structures like "equivalent alternate solutions", "position of required specificity/variation/optimization", "common preventable problem causes", "opposing/solution variables of problem types like irreversibilities/impossibilities", "suboptimal causality/interface variables", "important variable combination/structure interactions", "relevant cell type ratios", and other relevance structures'
 - 'identify a data set of relevant bio-system variable interactions (like "cell type ratios", "opposing immune effects interacting with optimal immune balance states", or "problem/solution ratios/structures/combinations") referenced in scientific research studies, and generate useful variants of graphs connecting these variable interactions (like causal/similarity/optimization organization graphs), and graphs of useful variants of these interactions (like combinations of these interactions) and iterations of interface analysis applications of these interaction structures/combinations (like alternation application patterns of relevant solution combinations, given different variable sets that cover all relevant variation)'
-- 'generate a graph of identified relevant graphs, and complete the graph of relevant graphs to a useful degree, to identify a subset of maximally relevant graphs to complete, like "highly covering interactive/coordinating graphs"'
+- 'identify a graph of identified relevant graphs, and complete the graph of relevant graphs to a useful degree, to identify a subset of maximally relevant graphs to complete, like "highly covering interactive/coordinating graphs"'
 
 
 ## Future optimized system states
