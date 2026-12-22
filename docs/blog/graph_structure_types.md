@@ -19,3 +19,15 @@ For example, the following combinations of graph structure types can be useful:
 - applying a 'input/output similarity graph' and a 'interface variable sequence graph' can be useful to identify 'output patterns/structures in generated possible interface variable sequences (like similarities in relevance of positions of sequences of interface variables)'
 - applying a 'graph with regular meaning interface connections' with another graph like a 'problem/solution connection graph' so that 'meaning is regularly integrated' such as how a regular 'problem/solution layer sequence' can mean 'matched/opposing problems/solutions'
 - applying a graph of 'iterations of interface structures' can be integrated with a graph of 'similar meanings of interface structures (as overlapping iterations)'
+
+
+## Related intents
+
+Intents related to 'combining graph structure types' includes core intents like:
+- 'specify' relevant graphs to a useful degree/structure or otherwise 'filter info by integrating graphs'
+- generate 'new/unique/independent' graphs
+- connect 'problem/solution or other relevance' structures
+- optimize graph interactions like 'graph integrations/optimizations'
+- identify relevant graphs of graphs
+- 'integrating relevance/meaning in a graph structure' by 'integrating/combining relevant graph structures' like 'graph structure types', or otherwise 'identify interactions between graphs that generate relevance structures'
+- identify the 'limits of info/relevance' that can be 'identified/derived with graph structures' using 'general graph definitions/descriptions'
