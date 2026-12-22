@@ -17,3 +17,5 @@ Combining/integrating these graph structure types can generate 'more relevant/co
 For example, the following combinations of graph structure types can be useful:
 - applying a 'system state graph' and a 'interface variable sequence graph' can be a useful causal graph to identify 'interface variable causes between system states'
 - applying a 'input/output similarity graph' and a 'interface variable sequence graph' can be useful to identify 'output patterns/structures in generated possible interface variable sequences (like similarities in relevance of positions of sequences of interface variables)'
+- applying a 'graph with regular meaning interface connections' with another graph like a 'problem/solution connection graph' so that 'meaning is regularly integrated' such as how a regular 'problem/solution layer sequence' can mean 'matched/opposing problems/solutions'
+- applying a graph of 'iterations of interface structures' can be integrated with a graph of 'similar meanings of interface structures (as overlapping iterations)'
