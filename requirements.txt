@@ -34,7 +34,7 @@ PyYAML==5.3.1
 requests==2.24.0
 rsa==4.5
 s3transfer==0.3.3
-scikit-learn==0.23.2
+scikit-learn==1.5.0
 scipy==1.5.2
 six==1.15.0
 threadpoolctl==2.1.0
