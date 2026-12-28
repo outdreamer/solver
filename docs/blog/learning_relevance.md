@@ -17,3 +17,9 @@ For example, the following sequence of relevance structures might be useful to l
 It's useful to start at the first relevant structure, and learn as complicated a structure as you possibly can 'learn/understand/remember/apply optimally for optimal intents'.
 
 'Learning and applying a structure' is not the same as 'thinking', because it involves 'depending on an explanation' and 'loading from memory' and 'applying pre-computed/defined comparisons', where 'thinking' is more 'relevantly defined' as 'difficult valuable mental work', but 'learning/applying a structure' (like the 'sequence' above, or even just a 'simple definition of relevance') is still better than 'no mental work' (like 'acting on urges, which are stored, simple, suboptimal, automatic, default solutions to historical problems').
+
+'Applying' relevance is different from just 'learning' relevance, since 'applying' relevance involves:
+- identifying what 'relevant comparisons/equivalences/differences' are useful to 'store' (apply as a constant), and which are useful to update/vary/adapt (apply as a variable), or similarly, whether it's likely to be useful to apply a thought process or an action
+- identifying whether a problem is solvable within a reasonable amount of time (so the solution is worth the cost of solving it), or similarly, identifying a complexity level of a problem, indicating whether it's important/useful/possible to solve
+- identifying whether info is sufficient to solve a problem or whether more info is required
+- identifying whether 'learning a new relevance structure' would 'optimize applying relevance'
