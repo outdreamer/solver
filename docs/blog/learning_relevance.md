@@ -1,13 +1,13 @@
 # Learning Relevance
 
 
-It's useful to identify different structures like 'sequences' of relevance to learn.
+It's useful to identify different structures like 'sequences' of relevance to learn, since analyzing relevance is like 'deciding what matters, or what is more important/useful'.
 
 
 ## Examples
 
 For example, the following sequence of relevance structures might be useful to learn in this sequence, which is an 'increasing complexity' sequence:
-- identify all interface variables (like uniqueness, complexity, generality, independence) that define relevance
+- identify all interface variables (like uniqueness, complexity, generality, independence) that define relevance (as in, 'uniqueness' is a 'component/input/generator/identifier of relevance')
 - identify combinations and other simple structures of interface variables
 - identify equivalence of combinations/structures of interface variables (like are 'multiple generality/independence interactions' more relevant or equivalent in relevance to 'one relevance definition graph')
 - identify optimal relevance of combinations/structures of interface variables
@@ -23,3 +23,4 @@ It's useful to start at the first relevant structure, and learn as complicated a
 - identifying whether a problem is solvable within a reasonable amount of time (so the solution is worth the cost of solving it), or similarly, identifying a complexity level of a problem, indicating whether it's important/useful/possible to solve
 - identifying whether info is sufficient to solve a problem or whether more info is required
 - identifying whether 'learning a new relevance structure' would 'optimize applying relevance'
+- identifying the 'maximally relevant comparisons to analyze/identify', or similarly, identifying 'optimal intents to apply relevance to solve'
