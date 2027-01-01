@@ -62,3 +62,6 @@ Reasons to laugh other than the funniness of a joke:
 - bc the comedian is way dumber (comedically dumber, unintentionally) than the person they're mocking for stupidity
 - bc the joke applies to the comedian, or bc the comedian is talking about themselves and clearly changed the pronoun to refer to someone else, or bc the joke depends on stereotypes/classic joke types that are irrelevant or more true about the comedian
 - the comedian misunderstood what 'relatable' means and think their jokes apply to everyone or a lot of people, but they're likely the only one who thinks it's 'relatable' and people are laughing bc they're 'weird' as in 'comedically wrong', or otherwise the comedian thinks people are laughing bc of 'relatability', but they're laughing at the comedian
+- bc you were distracted, so it falsely surprised you
+- bc the comedian confused 'annoying' for 'funny/unpredictable'
+- bc you were thinking of something funnier
