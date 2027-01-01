@@ -6,7 +6,7 @@ It's useful to identify 'joke' structures as 'irrelevance/similarity/error' stru
 
 ## Examples
 
-In the graphs numbered below, you can see the following example joke structures, which all depend on a 'simple similarity/difference' (which is why I say comedians are 'still working on their first invention', as these are 'simple/known structures', which also happen to be 'easily generated with errors', by definition of a subset of comedy as 'errors', rather than 'surprising/new structures'):
+In the graphs numbered below, you can see the following example joke structures, which all depend on a 'simple similarity/difference' (which is why I say comedians are 'still working on their first invention', as these are 'simple/known structures', which also happen to be 'easily generated with errors', by definition of a subset of comedy as 'errors', rather than 'surprising/new structures', and also they still 'havent gotten anything right yet, partly as a result of their pursuit of errors, like "line-crossing"', although it would be 'comedically surprising' if they ever did, which would be very funny, at some unspecified future point, which I hope they'll reach, though I don't expect them to, without my help):
 
 1. Irrelevant independent variable intersection
 - 'I was just trying to pee in the restroom, and some jerk goes "stop drawing all your answers with pee, answer the question, have you been drinking?' (irrelevant independent variable intersecting with the original straight line, in a right angle, representing orthogonality/independence)
