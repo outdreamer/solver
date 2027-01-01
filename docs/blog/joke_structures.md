@@ -1,0 +1,51 @@
+# Joke Structures
+
+
+It's useful to identify 'joke' structures as 'irrelevance/similarity/error' structures, to avoid depending on criminals, who tend to be 'good at errors/stupidity' and therefore 'good at jokes'. These kind of jokes are usually only entertaining/interesting/surprising to a stupid person, but it's still useful to identify the structures, so they can be automated.
+
+
+## Examples
+
+In the graphs numbered below, you can see the following example joke structures, which all depend on a 'simple similarity/difference':
+
+1. Irrelevant independent variable intersection
+- 'I was just trying to pee in the restroom, and some jerk goes "stop drawing all your answers with pee, answer the question, have you been drinking?' (irrelevant independent variable intersecting with the original straight line, in a right angle, representing orthogonality/independence)
+
+
+2. Multiple (more relevant) irrelevant independent variable intersections
+- 'I was just trying to pee in the restroom, and some jerk goes "stop drawing all your answers with pee, answer the question, have you been drinking your pee?"' (that adds another independent variable to the above)
+- 'I was just trying to pee in the restroom, and some jerk goes "stop drawing all your answers with pee, answer the question, have you been drinking the lord's pee?"' (that adds another independent variable to the above)
+
+
+3. Important (more relevant) irrelevant independent variable intersection (aligns with an important intersection on a graph)
+- "I thought about banning people of a certain orientation from the restroom, but then I realized I wouldn't be able to use it either, if it switched teams mid-pee"
+- 'I was just trying to pee in the restroom, and some jerk goes "stop drawing all your answers with pee, answer the question, have you been drinking the lord's pee, the one pee that could save humanity?"' (that adds another independent variable to the above, but makes it more important)
+
+
+4. Irrelevant as in 'unreasonable/insane/invalid' (like a 'wave') explanation of a relevant structure (like a 'straight/reasonable line')
+- "everything you do can also be simply explained by 'fear of peeing on criminals the slowest'" (an extremely stupid/irrelevant/incorrect fear)
+
+
+5. Stack of multiple errors, leading away from a relevance line
+- "I thought she was hitting on me, then I realized she was just 'being shallow and clingy, like all hostage victims are when I rescue them, and tell them what compliments would be nice to hear since I rescued them and all'" (multiple 'invalidating' structures)
+
+
+6. A double meaning/pun, where multiple interpretations of a structure/connection are possible
+- "my wife is a basketball star, she loves dribbling balls, but she won't touch my balls" (applies a double meaning of 'ball' in an extremely suboptimal way)
+
+
+7. A surprise twist, where a similarity appears to be correct initially, then becomes a difference (like a 'diverging angle')
+- "I would have assaulted him, but he was clearly asking for it, since he signed the consent form at the boxing gym, so it wasnt fun anymore, it was just work" (seems similar/sane/sensible initially, then has a 'different/stupid/irrelevant/weird/random/independent/unreasonable reason/priority/other interface variable', which also applies a relevance structure in the form of 'referencing idioms like "asking for it"')
+- "calling assault accusations 'ignorant' bc you didnt 'get him' as in, either didnt 'arrest him yet', or 'didnt understand that he wanted to assault the victim a lot more than that and was civilized by comparison', is like calling assault accusations 'irrelevant', bc you 'also assault your gatorade after a workout'"
+
+
+![Example Joke Structures](https://github.com/outdreamer/solver/blob/master/docs/blog/images/graph_joke_structures.png)
+
+
+## Related structures
+
+Related variables:
+- irrelevance (connecting a normal sentence to something that is usually irrelevant like 'evil/disgust/stupidity' usually generates a 'surprising statement' and explains a lot of comedy)
+- truth ratio (the more true, realistic, important, unique, efficient, or otherwise relevant, the bigger the surprise when an irrelevant connection is made with those relevant variables, just like how it's more surprising to connect simple structures in a new way given that most of their connections are already identified/known)
+- simplicity/efficiency (like 'brevity' is a useful variable for 'maximal surprise with simple/trivial differences')
+- meta-humor (comedy about comedy/comedians is often more surprising and funny than most jokes)
