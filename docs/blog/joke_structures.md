@@ -24,13 +24,15 @@ In the graphs numbered below, you can see the following example joke structures,
 
 4. Irrelevant as in 'unreasonable/insane/invalid' (like a 'wave') explanation of a relevant structure (like a 'straight/reasonable line')
 - "everything you do can also be simply explained by 'fear of peeing on criminals the slowest'" (an extremely stupid/irrelevant/incorrect fear)
+- otherwise, similarly to a 'pair of irrelevant but intersecting lines', 'crossing a line/boundary' is an 'unexpected/surprising' structure (if you've never identified it before, so it's surprising like 'once') bc it's 'expected' to 'uphold expectations/fulfill requirements' like by 'staying within the lines' or 'avoiding crossing the line/boundary'
+- similarly, 'applying a difference (like changing a pronoun or applying the word "not" to every sentence)' is another simple irrelevance structure
 
 
 5. Stack of multiple errors, leading away from a relevance line
 - "I thought she was hitting on me, then I realized she was just 'being shallow and clingy, like all hostage victims are when I rescue them, and tell them what compliments would be nice to hear since I rescued them and all'" (multiple 'invalidating' structures)
 
 
-6. A double meaning/pun, where multiple interpretations of a structure/connection are possible
+6. A double meaning/pun, where multiple interpretations of a structure/connection are possible (a 'double meaning' is a 'different possible meaning', and 'meaning' means basically 'relevance', or a 'definition' which is an 'interface')
 - "my wife is a basketball star, she loves dribbling balls, but she won't touch my balls" (applies a double meaning of 'ball' in an extremely suboptimal way)
 
 
