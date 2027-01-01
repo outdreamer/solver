@@ -1,12 +1,12 @@
 # Joke Structures
 
 
-It's useful to identify 'joke' structures as 'irrelevance/similarity/error' structures, to avoid depending on criminals, who tend to be 'good at errors/stupidity' and therefore 'good at jokes'. These kind of jokes are usually only entertaining/interesting/surprising to a stupid person, but it's still useful to identify the structures, so they can be automated.
+It's useful to identify 'joke' structures as 'irrelevance/similarity/error' structures, to avoid depending on criminals, who tend to be 'good at errors/stupidity' and therefore 'good at jokes'. These kind of jokes are usually only entertaining/interesting/surprising to a mentally incompetent person, but it's still useful to identify the structures, so they can be automated. Similar to how it's useful to identify relevance, it's useful to identify irrelevance.
 
 
 ## Examples
 
-In the graphs numbered below, you can see the following example joke structures, which all depend on a 'simple similarity/difference':
+In the graphs numbered below, you can see the following example joke structures, which all depend on a 'simple similarity/difference' (which is why I say comedians are 'still working on their first invention', as these are 'simple/known structures', which also happen to be 'easily generated with errors', by definition of a subset of comedy as 'errors', rather than 'surprising/new structures'):
 
 1. Irrelevant independent variable intersection
 - 'I was just trying to pee in the restroom, and some jerk goes "stop drawing all your answers with pee, answer the question, have you been drinking?' (irrelevant independent variable intersecting with the original straight line, in a right angle, representing orthogonality/independence)
@@ -25,7 +25,7 @@ In the graphs numbered below, you can see the following example joke structures,
 4. Irrelevant as in 'unreasonable/insane/invalid' (like a 'wave') explanation of a relevant structure (like a 'straight/reasonable line')
 - "everything you do can also be simply explained by 'fear of peeing on criminals the slowest'" (an extremely stupid/irrelevant/incorrect fear)
 - otherwise, similarly to a 'pair of irrelevant but intersecting lines', 'crossing a line/boundary' is an 'unexpected/surprising' structure (if you've never identified it before, so it's surprising like 'once') bc it's 'expected' to 'uphold expectations/fulfill requirements' like by 'staying within the lines' or 'avoiding crossing the line/boundary'
-- similarly, 'applying a difference (like changing a pronoun or applying the word "not" to every sentence)' is another simple irrelevance structure
+- similarly, 'applying a difference (like "changing a pronoun" or "applying the word not to every sentence")' is another simple irrelevance structure
 
 
 5. Stack of multiple errors, leading away from a relevance line
