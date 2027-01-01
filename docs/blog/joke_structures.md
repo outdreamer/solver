@@ -51,3 +51,12 @@ Related variables:
 - truth ratio (the more true, realistic, important, unique, efficient, or otherwise relevant, the bigger the surprise when an irrelevant connection is made with those relevant variables, just like how it's more surprising to connect simple structures in a new way given that most of their connections are already identified/known)
 - simplicity/efficiency (like 'brevity' is a useful variable for 'maximal surprise with simple/trivial differences')
 - meta-humor (comedy about comedy/comedians is often more surprising and funny than most jokes)
+
+Reasons to laugh other than the funniness of a joke:
+- the comedian used the same joke formula (yet again), which is the opposite of surprising, and then looked around expecting a laugh
+- being polite, laughing in a similar forced way, as the comedian 'forces a laugh at jokes directed at them'
+- bc the comedian missed a more relevant joke opportunity
+- bc the comedian is getting paid for this
+- bc the comedian seems surprised by the twist ending, or surprised that they came up with it as well
+- bc the reason the comedian 'expects a laugh or thinks the joke is funny' is that the joke 'violates a taboo', without really thinking that through, as in thinking about what that means (it means they see 'errors' as 'freedom')
+- bc the comedian is way dumber (comedically dumber, unintentionally) than the person they're mocking for stupidity
