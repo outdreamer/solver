@@ -46,6 +46,10 @@ In the graphs numbered below, you can see the following example joke structures,
 
 ## Related structures
 
+Generative joke functions:
+- iterate changes/differences (or specifically, iterate 'extreme/relevant' differences)
+- connect to defined irrelevant variables
+
 Related variables:
 - irrelevance (connecting a normal sentence to something that is usually irrelevant like 'evil/disgust/stupidity' usually generates a 'surprising statement' and explains a lot of comedy)
 - truth ratio (the more true, realistic, important, unique, efficient, or otherwise relevant, the bigger the surprise when an irrelevant connection is made with those relevant variables, just like how it's more surprising to connect simple structures in a new way given that most of their connections are already identified/known)
